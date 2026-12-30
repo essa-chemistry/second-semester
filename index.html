@@ -270,6 +270,21 @@
     .c4 .btn-open { background: var(--indigo); }
     .c4:hover { border-color: var(--indigo); }
 
+
+    /* بطاقة الاختبار النهائي — تمييز بصري واضح */
+    .c-review {
+      background: linear-gradient(145deg, #fff7ed 0%, #ffedd5 100%);
+      border: 2px solid #f97316;
+      box-shadow: 0 8px 24px rgba(234, 88, 12, 0.16);
+    }
+    .c-review .card-stripe { height: 8px; background: linear-gradient(90deg, #dc2626, #f97316, #facc15); }
+    .c-review .lesson-num { background: #7c2d12; color: #ffffff; }
+    .c-review .lesson-title { color: #7c2d12; }
+    .c-review .topics-list { border-top-color: #fdba74; }
+    .c-review .topics-list li::before { color: #ea580c; }
+    .c-review .btn-open { background: linear-gradient(135deg, #c2410c, #ea580c); box-shadow: 0 4px 12px rgba(194, 65, 12, 0.22); }
+    .c-review:hover { border-color: #c2410c; box-shadow: 0 12px 30px rgba(234, 88, 12, 0.22); }
+
     .c5 .card-stripe { background: var(--primary); }
     .c5 .lesson-num { background: var(--primary-tint); color: var(--primary-dark); }
     .c5 .topics-list li::before { color: var(--primary); }
@@ -732,19 +747,19 @@
         </a>
       </div>
 
-      <!-- مراجعة اختبار الكيمياء -->
-      <div class="lesson-card c4">
+      <!-- مراجعة الاختبار النهائي كيمياء 2-1 -->
+      <div class="lesson-card c-review">
         <div class="card-stripe"></div>
-        <span class="lesson-num">مراجعة للاختبار</span>
-        <h2 class="lesson-title">مراجعة اختبار الكيمياء — الصف الثاني الثانوي</h2>
-        <p class="lesson-desc">مراجعة تفاعلية تساعد الطلاب على الاستعداد للاختبار القادم والتدرب على مفاهيم الكيمياء.</p>
+        <span class="lesson-num">⭐ مراجعة الاختبار النهائي 1448</span>
+        <h2 class="lesson-title">chem-2-1-final-review</h2>
+        <p class="lesson-desc">بنك أسئلة تفاعلي شامل لمراجعة منهج كيمياء 2-1، مع إظهار الإجابة الصحيحة والتعليل مباشرة.</p>
         <ul class="topics-list">
-          <li>تدريب ومراجعة للمفاهيم المقررة</li>
-          <li>أسئلة تفاعلية للاستعداد للاختبار</li>
-          <li>تقييم ذاتي لمستوى الاستيعاب</li>
+          <li>ستة أجزاء تغطي موضوعات المنهج</li>
+          <li>أسئلة اختيار من متعدد مع التعليل</li>
+          <li>اختبر نفسك بأربعين سؤالًا عشوائيًا</li>
         </ul>
-        <a href="Review%20the%20chemistry%202%20test.html" class="btn-open">
-          <span>بدء مراجعة الاختبار</span>
+        <a href="chem-2-1-final-review.html" class="btn-open">
+          <span>ابدأ مراجعة الاختبار النهائي</span>
           <span aria-hidden="true">←</span>
         </a>
       </div>
